@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>ApplyPilot · 검증 결과와 로드맵</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#132e3c;--text:#395362;--violet:#046e64;--rule:#d5e1df;--wash:#e5f5ef;--quiet:#f6f9f8}
+body{margin:0;background:white;color:var(--ink);font-family:"Noto Sans KR","Pretendard","Malgun Gothic","Apple SD Gothic Neo",system-ui,sans-serif;font-size:clamp(24px,min(1.86vw,3.28vh),40px);letter-spacing:-.042em;word-break:keep-all;line-height:1.45}
+main{width:min(100%,2450px);min-height:100svh;margin:0 auto;display:flex;flex-direction:column;padding:4.6vh 5vw 3vh;gap:3.4vh}
+h1,h2,p,ol{margin:0}
+h1{font-size:clamp(44px,min(4vw,7vh),92px);line-height:1.2;letter-spacing:-.055em;margin:1.9vh 0 .9vh;font-weight:760}
+p{color:var(--text)}
+a{color:var(--violet);text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:.22em}
+a:focus-visible{outline:3px solid var(--violet);outline-offset:4px}
+.section{color:var(--violet);font-weight:650}
+.lead{line-height:1.42;font-size:1.04em}
+.frame{border:1px solid var(--rule);border-radius:16px;overflow:hidden}
+table{border-spacing:0;width:100%;text-align:left;font-size:inherit}
+th,td{padding:.48em 1em;line-height:1.38}
+thead th{background:var(--quiet);color:var(--text);font-weight:600}
+tbody td,tbody th{border-top:1px solid var(--rule)}
+tbody th{font-weight:640}
+td{color:var(--text)}
+td strong{color:var(--violet);font-weight:750}
+.highlight>*{background:var(--wash)}
+.highlight>:first-child{box-shadow:inset .14em 0 var(--violet)}
+footer{display:flex;align-items:center;justify-content:space-between;gap:1em;margin-top:auto;color:var(--text)}
+footer nav{display:flex;align-items:center;gap:1.45em}
+footer a{white-space:nowrap}
+footer a:last-child{font-weight:640}
+footer .secondary{color:var(--text);font-weight:500}
+body:after{content:"";position:fixed;bottom:0;left:0;height:4px;width:var(--progress);background:#0a8075}
+@media(max-width:1080px),(max-height:690px){main{gap:2.3vh;padding:3.3vh 4vw 2.7vh}h1{margin:1.2vh 0 .8vh}td,th{padding:.42em .65em}}
+@media(max-width:940px){main{padding:1em .8em;gap:1em}footer,footer nav{flex-wrap:wrap;gap:.7em}th,td{padding:.45em .38em}.frame{overflow:auto}table{min-width:620px}body:after{display:none}}
+@media print{@page{size:16in 9in;margin:0}*{print-color-adjust:exact;-webkit-print-color-adjust:exact}footer nav{display:none}main{height:100vh}}
+:root{--progress:100%}
+thead th:first-child{width:26%}
+thead th:nth-child(2){width:28%}
+.highlight td{font-weight:700;letter-spacing:.01em}
+.plan{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.3vw}
+article{border:1px solid var(--rule);border-radius:16px;padding:.82em .92em}
+article div{display:inline-block;color:#046659;background:#dff2ed;padding:.05em .51em;border-radius:1em;font-weight:650}
+h2{font-size:1.1em;line-height:1.25;margin:.49em 0 .23em;letter-spacing:-.05em}
+article p{line-height:1.38}
+@media(max-width:1175px),(max-height:760px){main{gap:2.7vh;padding-block:3.1vh 2.5vh}h1{margin:1.3vh 0 .65vh}th,td{padding:.33em .74em}article{padding:.58em .7em}h2{margin:.35em 0 .16em}article p{line-height:1.32}footer nav{gap:.7em}}
+@media(max-width:940px){.plan{grid-template-columns:1fr;gap:.7em}}
+@media(max-width:660px){table{min-width:0}tr{display:grid;grid-template-columns:1fr}thead{display:none}tbody tr td{border-top:0}td:before{color:var(--violet);font-weight:650}td:nth-child(2):before{content:"1차　"}td:nth-child(3):before{content:"2차　"}}
+@media(min-width:941px){
+ main{gap:2.9vh;padding-block:3.8vh 2.7vh}
+ th,td{padding:.39em .76em}
+ article{padding:.72em .78em}
+}
+@media(min-width:941px) and (max-height:785px){
+ main{gap:2.6vh;padding-block:3.2vh 2.6vh}
+ th,td{padding:.34em .6em}
+ article{padding:.59em .68em}
+}
+@media(min-width:941px) and (max-height:820px){
+ main{gap:2vh;padding-block:2.5vh 2vh}h1{margin:.6vh 0}th,td{padding:.28em .5em}article{padding:.5em .6em}
+ h2{margin:.28em 0 .18em}article p{line-height:1.25}
+}
+@media(min-width:941px) and (max-height:670px){
+ main{gap:1.4vh;padding-block:1.5vh}h1{font-size:40px}th,td{padding:.19em .42em}article{padding:.35em .45em}
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+<a class="section" href="../index.html" aria-label="ApplyPilot 현황판으로 이동">ApplyPilot</a>
+<h1>검증 결과와 로드맵</h1>
+<p class="lead">교육용 사례 10건에서 지원 자격과 추천 판단이 사전에 정한 기준과 맞는지 확인했습니다.</p>
+</header>
+<section class="frame" aria-label="교육용 사례 재평가 결과">
+<table>
+<thead><tr><th scope="col">평가 사례</th><th scope="col">1차 판단</th><th scope="col">수정 후 판단</th></tr></thead>
+<tbody>
+<tr><th scope="row">기기 실습 기록 없음</th><td>자격 미달로 제외</td><td>실제로 실습했는지 먼저 확인</td></tr>
+<tr><th scope="row">AI로 코드 작성</th><td>추천 보류</td><td>여러 AI를 함께 운영·검증했는지 확인</td></tr>
+<tr class="highlight"><th scope="row">기준에 맞게 판단한 사례</th><td>10건 중 8건</td><td><strong>같은 10건 중 10건</strong></td></tr>
+</tbody>
+</table>
+</section>
+<section class="plan" aria-label="후속 검증 계획">
+<article><div>일주일 뒤</div><h2>빠진 경험 먼저 묻기</h2><p>이력에 없다는 이유로 지원자를 잘못 제외하는 일을 줄입니다.</p></article>
+<article><div>한 달 뒤</div><h2>추천과 지원 의향 비교</h2><p>어떤 공고에서 추천과 실제 선택이 다른지 알 수 있습니다.</p></article>
+<article><div>세 달 뒤</div><h2>공고 비교 시간 측정</h2><p>직접 고를 때보다 시간이 얼마나 줄었는지 확인합니다.</p></article>
+</section>
+<footer><span>새 공고의 추천 정확도와 시간 단축률은 아직 측정 전입니다.</span>
+<nav aria-label="발표 자료"><a class="secondary" href="intro.html">소개</a><a href="../evidence.html">채점 근거 ↗</a></nav></footer>
+</main>
+<script>
+document.addEventListener("keydown",e=>{if(e.key==="ArrowLeft")location.href="intro.html"})
+</script>
+</body>
+</html>

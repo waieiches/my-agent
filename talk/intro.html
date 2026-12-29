@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>ApplyPilot · 과제 소개</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#132e3c;--text:#395362;--violet:#046e64;--rule:#d5e1df;--wash:#e5f5ef;--quiet:#f6f9f8}
+body{margin:0;background:white;color:var(--ink);font-family:"Noto Sans KR","Pretendard","Malgun Gothic","Apple SD Gothic Neo",system-ui,sans-serif;font-size:clamp(24px,min(1.86vw,3.28vh),40px);letter-spacing:-.042em;word-break:keep-all;line-height:1.45}
+main{width:min(100%,2450px);min-height:100svh;margin:0 auto;display:flex;flex-direction:column;padding:4.6vh 5vw 3vh;gap:3.4vh}
+h1,h2,p,ol{margin:0}
+h1{font-size:clamp(44px,min(4vw,7vh),92px);line-height:1.2;letter-spacing:-.055em;margin:1.9vh 0 .9vh;font-weight:760}
+p{color:var(--text)}
+a{color:var(--violet);text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:.22em}
+a:focus-visible{outline:3px solid var(--violet);outline-offset:4px}
+.section{color:var(--violet);font-weight:650}
+.lead{line-height:1.42;font-size:1.04em}
+.frame{border:1px solid var(--rule);border-radius:16px;overflow:hidden}
+table{border-spacing:0;width:100%;text-align:left;font-size:inherit}
+th,td{padding:.48em 1em;line-height:1.38}
+thead th{background:var(--quiet);color:var(--text);font-weight:600}
+tbody td,tbody th{border-top:1px solid var(--rule)}
+tbody th{font-weight:640}
+td{color:var(--text)}
+td strong{color:var(--violet);font-weight:750}
+.highlight>*{background:var(--wash)}
+.highlight>:first-child{box-shadow:inset .14em 0 var(--violet)}
+footer{display:flex;align-items:center;justify-content:space-between;gap:1em;margin-top:auto;color:var(--text)}
+footer nav{display:flex;align-items:center;gap:1.45em}
+footer a{white-space:nowrap}
+footer a:last-child{font-weight:640}
+footer .secondary{color:var(--text);font-weight:500}
+body:after{content:"";position:fixed;bottom:0;left:0;height:4px;width:var(--progress);background:#0a8075}
+@media(max-width:1080px),(max-height:690px){main{gap:2.3vh;padding:3.3vh 4vw 2.7vh}h1{margin:1.2vh 0 .8vh}td,th{padding:.42em .65em}}
+@media(max-width:940px){main{padding:1em .8em;gap:1em}footer,footer nav{flex-wrap:wrap;gap:.7em}th,td{padding:.45em .38em}.frame{overflow:auto}table{min-width:620px}body:after{display:none}}
+@media print{@page{size:16in 9in;margin:0}*{print-color-adjust:exact;-webkit-print-color-adjust:exact}footer nav{display:none}main{height:100vh}}
+:root{--progress:33.33%}
+h1{letter-spacing:-.04em}
+.flow{background:var(--quiet);display:grid;grid-template-columns:23% 1fr 23%;align-items:center;padding:3.9vh 2.4vw}
+.end{background:white;border:1px solid #d4e1de;border-radius:.52em;padding:.7em .3em .8em .9em;line-height:1.4;font-weight:650}
+.end b{display:block;margin-bottom:.36em;font-weight:560;color:var(--text)}
+.output{border-color:#228e7e}
+.output b{color:var(--violet)}
+ol{list-style:none;display:flex;align-self:stretch;position:relative;align-items:center;padding:0 .18em}
+ol:before,ol:after{content:"";position:absolute;top:calc(50% - .96em);height:2px;background:var(--violet);left:0;right:0}
+ol:after{left:auto;right:2px;height:.33em;width:.33em;background:none;border:solid var(--violet);border-width:2px 2px 0 0;transform:translateY(-40%) rotate(45deg)}
+li{flex:1;text-align:center;position:relative;font-weight:580;line-height:1.4}
+li b{display:grid;place-items:center;margin:0 auto .52em;border-radius:50%;font-weight:700;color:white;background:var(--violet);width:1.92em;height:1.92em;box-shadow:0 0 0 .23em var(--quiet)}
+thead th:first-child{width:38%}
+@media(max-height:690px){.flow{padding:2.3vh 2.2vw}}
+@media(max-width:940px){.flow{grid-template-columns:1fr;gap:1em;padding:.7em}.end{padding:.55em}.end b{display:inline;margin-right:.8em}ol:after,ol:before{display:none}}
+@media(max-width:580px){ol{display:grid;gap:.45em}li{text-align:left}li b{display:inline-grid;margin:0 .6em 0 0}table{min-width:0}thead th:first-child{width:auto}tr{display:grid;grid-template-columns:1fr 1.52fr 1.3fr}tr>:first-child{grid-column:1/-1}td{border-top:0}thead th:first-child{display:none}}
+h1 span{font-size:.72em;font-weight:620;letter-spacing:-.055em;margin-left:.23em}@media(max-width:775px){h1 span{display:block;margin:.22em 0 0}}
+@media(min-width:941px) and (max-width:1215px){.end{font-size:24px;padding-left:.4em}.flow{padding-inline:1.15vw;grid-template-columns:24% 1fr 24%}th,td{padding-inline:.5em}}
+@media(max-width:640px){table{min-width:650px}tr{display:table-row}thead th:first-child{display:table-cell}}
+.goal{display:flex;align-items:center;gap:1.1em;background:var(--wash);padding:1em 1.25em;border-left:5px solid var(--violet);border-radius:0 .6em .6em 0;margin-top:1.5vh}.goal p{order:-1;color:var(--violet);font-weight:700}.goal h2{font-size:1.35em;font-weight:620}.goal strong{color:var(--violet);margin-left:.15em}.explain{line-height:1.5}.output b{font-weight:650}.flow{padding-block:5vh}@media(max-height:700px){.flow{padding-block:2vh}.goal{padding:.65em 1em}}@media(max-width:940px){.goal{align-items:baseline;flex-wrap:wrap;gap:.4em}.flow{padding-block:1em}}
+@media(min-width:941px){.goal{flex-wrap:wrap;gap:.2em 1em}.goal h2{font-size:1.18em}.goal p{color:var(--ink);font-weight:600}}
+@media(min-width:941px) and (max-height:750px){main{gap:2.3vh;padding-block:3vh 2.2vh}.flow{padding-block:2.4vh}.goal{margin-top:0;padding:.6em 1em}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<a class="section" href="../index.html" aria-label="과제 소개 · 현황판으로 이동">과제 소개</a>
+<h1>ApplyPilot <span>개인 맞춤 채용공고 추천</span></h1>
+<p class="lead">신입·인턴을 찾는 취준생은 공고마다 지원 자격과 자신의 경험을 일일이 대조해야 합니다.</p>
+</header>
+<section class="flow frame" aria-label="ApplyPilot의 처리 순서">
+<div class="end"><b>입력</b>희망 조건과 이력</div>
+<ol>
+<li><b>1</b>공고 검색</li><li><b>2</b>지원 자격 확인</li><li><b>3</b>업무·경험 비교</li>
+</ol>
+<div class="end output"><b>찾은 공고 전체</b>추천 공고와 근거</div>
+</section>
+<section class="goal">
+<p>공고 비교 시간</p>
+<span>현재　아직 측정 전</span>
+<h2>목표 <strong>50% 이상 단축</strong></h2>
+</section>
+<p class="explain">희망 조건과 이력을 한 번 등록하면, 추천 근거를 보고 지원할 곳을 직접 고를 수 있습니다.</p>
+<footer><a href="../index.html">← 과제 현황판</a>
+<nav aria-label="발표 순서"><a class="secondary" href="roadmap.html">검증과 로드맵</a><a id="demo" href="../app/index.html">공고 선별 결과 보기 →</a></nav></footer>
+</main>
+<script>
+document.addEventListener("keydown",e=>{if(e.key==="ArrowRight")location.href="roadmap.html"})
+</script>
+</body>
+</html>
